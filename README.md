@@ -23,4 +23,5 @@ Busco aprimorar continuamente minhas habilidades por meio de novos projetos, apl
   </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=andrelu.f1452@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
 </div>
